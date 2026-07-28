@@ -20,7 +20,7 @@ jobs:
           node-version: 22
 
       - name: Install project dependencies
-        run: npm ci
+        run: npm i
 
       - name: Create env file
         run: |
