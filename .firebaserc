@@ -1,5 +1,14 @@
 {
     "projects": {
         "default": "colibriproject-dev-portal"
+    },
+    "targets": {
+        "colibriproject-dev-portal": {
+            "hosting": {
+                "landing": [
+                    "colibriproject-dev-portal"
+                ]
+            }
+        }
     }
 }
